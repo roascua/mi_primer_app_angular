@@ -1,3 +1,13 @@
 import { Routes } from '@angular/router';
-
-export const routes: Routes = [];
+import { Tailwind } from './tailwind/tailwind';
+import { Body } from './body/body';
+import { Directivas } from './directivas/directivas';
+import { Catalogo } from './catalogo/catalogo';
+import { Signal } from './signal/signal';
+export const routes: Routes = [
+    {path: 'tailwind', component: Tailwind, title: 'Tailwind'},
+    {path: 'inicio', component: Body, title: 'Inicio'},
+    {path: 'directivas', component: Directivas, title: 'Directivas'},
+    {path: 'catalogo', component: Catalogo, title: 'Catalogo'},
+    {path: 'signal', component: Signal, title: 'Signal'}
+];
